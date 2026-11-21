@@ -21,7 +21,7 @@ The objective is to identify performance patterns, compare workload characterist
 
 ### Dataset Overview
 
-The project uses the High-resolution AI Data Center Training Workloads Dataset obtained from Figshare.
+The project uses high-resolution GPU telemetry data collected across multiple AI workload configurations.
 
 | Characteristic | Description |
 |---|---|
@@ -39,6 +39,10 @@ The project uses the High-resolution AI Data Center Training Workloads Dataset o
 | Recording duration | Approximately 15 minutes |
 
 Duplicate recordings were identified through SHA-256 checksums and excluded from the unique analytical session inventory.
+
+### Dataset Considerations
+
+The analytical workflow is designed to accommodate GPU telemetry data from different sources and experimental environments. Dataset-specific details can be updated as the project evolves.
 
 ### Project Workflow
 
