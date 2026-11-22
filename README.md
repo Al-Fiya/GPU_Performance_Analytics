@@ -6,7 +6,7 @@
 
 This project investigates GPU performance characteristics across two major AI workload categories: Text Generation Large Language Models (LLMs) and Image Generation Diffusion Models.
 
-The research examines GPU utilization, memory consumption, power consumption, and temperature across NVIDIA B200 and H100 GPU configurations.
+The research examines GPU utilization, memory consumption, power consumption, and temperature across various GPU configurations.
 
 The objective is to identify performance patterns, compare workload characteristics, evaluate resource utilization, and derive evidence-based insights from high-resolution GPU telemetry data.
 
