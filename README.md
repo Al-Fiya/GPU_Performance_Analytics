@@ -94,4 +94,14 @@ The research and analytical workflow has been completed, including dataset acqui
 The project demonstrates an end-to-end analytical approach to evaluating GPU resource utilization across AI workloads.
 This repository contains a curated selection of project documentation, analytical code, and key results.
 
+## Technical Methodology
+
+The project followed a structured analytical workflow:
+
+1. **Data Profiling:** Examined dataset structure, variables, distributions, and data quality.
+2. **Data Quality Assessment:** Identified missing values, duplicate records, and potential inconsistencies.
+3. **Exploratory Data Analysis:** Investigated GPU utilization, memory consumption, power usage, and temperature patterns.
+4. **Performance Comparison:** Compared various GPU behaviour across LLM and diffusion workloads.
+5. **Statistical Analysis:** Applied statistical methods to evaluate performance differences and workload patterns.
+6. **Performance Pattern Identification:** Examined resource utilization patterns, potential bottlenecks, and anomalies.
 
