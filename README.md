@@ -1,107 +1,84 @@
 # GPU Performance Analytics
 
-## Research-Oriented Analysis of GPU Performance Across AI Workloads
+A research-oriented project exploring GPU performance, workload behaviour, memory usage, and computational efficiency across different NVIDIA GPU models.
 
-### Project Overview
+The project combines Python-based exploratory data analysis, statistical comparisons, and an interactive Streamlit dashboard to investigate GPU performance patterns and derive analytical insights.
 
-This project investigates GPU performance characteristics across two major AI workload categories: Text Generation Large Language Models (LLMs) and Image Generation Diffusion Models.
+## Project Overview
 
-The research examines GPU utilization, memory consumption, power consumption, and temperature across various GPU configurations.
+GPU performance is an important consideration when evaluating hardware for computationally intensive workloads. This project investigates GPU benchmark and performance records to understand differences across GPU models and workload conditions.
 
-The objective is to identify performance patterns, compare workload characteristics, evaluate resource utilization, and derive evidence-based insights from high-resolution GPU telemetry data.
+The analysis focuses on:
 
-### Research Objectives
+- Comparing performance across GPU models.
+- Evaluating GPU generation-level performance differences.
+- Investigating workload-specific performance behaviour.
+- Examining reported device memory usage.
+- Identifying and analysing timing anomalies.
+- Presenting findings through statistical analysis and interactive visualisation.
 
-- Analyze GPU utilization and memory consumption patterns.
-- Compare B200 and H100 GPU performance characteristics.
-- Investigate differences between LLM and diffusion workloads.
-- Examine power consumption and thermal behavior.
-- Perform statistical comparisons across workload categories.
-- Identify unusual or noteworthy resource utilization patterns.
-
-### Dataset Overview
-
-The project uses high-resolution GPU telemetry data collected across multiple AI workload configurations.
-
-| Characteristic | Description |
-|---|---|
-| GPU models | NVIDIA B200 and H100 |
-| Workload categories | LLM and Diffusion |
-| Original CSV recordings | 42 |
-| Unique recordings | 32 |
-| B200 recordings | 16 |
-| H100 recordings | 16 |
-| LLM recordings | 18 |
-| Diffusion recordings | 14 |
-| Rows per recording | 45,000 |
-| Columns per recording | 61 |
-| GPUs monitored | 8 |
-| Recording duration | Approximately 15 minutes |
-
-Duplicate recordings were identified through SHA-256 checksums and excluded from the unique analytical session inventory.
-
-### Dataset Considerations
-
-The analytical workflow is designed to accommodate GPU telemetry data from different sources and experimental environments. Dataset-specific details can be updated as the project evolves.
-
-### Project Workflow
+## Methodology
 
 The project follows a structured analytical workflow:
 
-1. Research Problem Definition
-2. Dataset Discovery and Acquisition
-3. Dataset Inventory and Quality Assessment
-4. Data Cleaning and Preparation
-5. Exploratory Data Analysis (EDA)
-6. GPU Performance Analysis
-7. Statistical Comparison of Workloads
-8. Performance Pattern Identification
-9. Findings and Research Documentation
+1. **Data Acquisition:** Preparing benchmark and performance records for analysis.
+2. **Data Preparation:** Cleaning, transforming, and standardising GPU information.
+3. **Exploratory Data Analysis:** Examining dataset distributions and performance characteristics.
+4. **Performance Analysis:** Comparing throughput and memory usage across GPU models.
+5. **Statistical Analysis:** Investigating performance differences across workloads and configurations.
+6. **Anomaly Analysis:** Identifying unusual timing patterns and examining their distribution.
+7. **Dashboard Development:** Building an interactive Streamlit application to explore analytical findings.
 
-### Technical Approach
+## Key Research Areas
 
-The analysis includes:
+- GPU model-level performance comparisons.
+- GPU generation-level comparisons.
+- Workload-specific performance behaviour.
+- Throughput and memory relationships.
+- Timing overhead and anomaly patterns.
 
-- Dataset profiling and schema validation.
-- Missing-value and duplicate analysis.
-- GPU utilization and memory analysis.
-- Resource consumption comparisons.
-- Descriptive statistical analysis.
-- Workload-level statistical comparisons.
-- Identification of notable performance patterns.
+## Technology Stack
 
-### Tools and Technologies
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Visualisation:** Matplotlib, Seaborn, Plotly
+- **Statistical Analysis:** SciPy
+- **Dashboard:** Streamlit
+- **Environment:** Google Colab, Jupyter Notebook
+- **Version Control:** Git and GitHub
 
-- Python
-- Google Colab
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- SciPy
-- Statistical Analysis
-- Data Visualization
+## Running the Dashboard
 
-### Dataset Limitations
+Install the required dependencies:
 
-The source telemetry contains missing CPU power and CPU temperature measurements. These variables are therefore not suitable for direct quantitative analysis in the current dataset.
+```bash
+pip install -r requirements.txt
+```
 
-The analysis is also limited to the available GPU configurations, workloads, and recording conditions.
+Launch the Streamlit application:
 
-### Project Status
+```bash
+streamlit run dashboard/app.py
+```
 
-The research and analytical workflow has been completed, including dataset acquisition, quality assessment, exploratory data analysis, GPU performance analysis, statistical comparisons, and identification of notable performance patterns.
-The project demonstrates an end-to-end analytical approach to evaluating GPU resource utilization across AI workloads.
-This repository contains a curated selection of project documentation, analytical code, and key results.
+The dashboard requires the processed dataset at the configured project data path. Refer to the project setup instructions before launching the application.
 
-## Technical Methodology
+## Important Research Note
 
-The project followed a structured analytical workflow:
+The findings represent patterns observed within the dataset and experimental conditions used in the analysis. They should not automatically be generalised to every GPU configuration or computational workload.
 
-1. **Data Profiling:** Examined dataset structure, variables, distributions, and data quality.
-2. **Data Quality Assessment:** Identified missing values, duplicate records, and potential inconsistencies.
-3. **Exploratory Data Analysis:** Investigated GPU utilization, memory consumption, power usage, and temperature patterns.
-4. **Performance Comparison:** Compared various GPU behaviour across LLM and diffusion workloads.
-5. **Statistical Analysis:** Applied statistical methods to evaluate performance differences and workload patterns.
-6. **Performance Pattern Identification:** Examined resource utilization patterns, potential bottlenecks, and anomalies.
+Performance can vary depending on hardware configuration, software versions, workload characteristics, and testing conditions.
 
+## Future Scope
+
+Potential extensions include:
+
+- Incorporating additional GPU performance datasets.
+- Evaluating performance across different computational workloads.
+- Integrating authorised enterprise GPU telemetry.
+- Extending comparative analysis to workload-specific performance indicators.
+- Developing additional analytical and predictive capabilities.
+
+## Project Focus
+
+GPU Performance Analysis | Exploratory Data Analysis | Statistical Research | Performance Benchmarking | Interactive Visualisation
