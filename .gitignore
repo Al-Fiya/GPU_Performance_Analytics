@@ -1,0 +1,18 @@
+# Dataset files
+data/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Environment and credentials
+.env
+.venv/
+venv/
+
+# Logs and system files
+*.log
+.DS_Store
